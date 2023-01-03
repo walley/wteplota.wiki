@@ -2,4 +2,4 @@ Welcome to the wteplota wiki!
 
 [[tuya]]
 
-https://wiot.eu
+https://wiot.cz
