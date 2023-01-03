@@ -1,3 +1,5 @@
 Welcome to the wteplota wiki!
 
 [[tuya]]
+
+https://iot.tuya.com/
